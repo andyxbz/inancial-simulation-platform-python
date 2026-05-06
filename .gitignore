@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+venv/
+
+# Env files
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Local vector stores / runtime data
+vector_store/
+
+# OS
+.DS_Store
+Thumbs.db
